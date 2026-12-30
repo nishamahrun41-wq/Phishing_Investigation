@@ -1,4 +1,4 @@
-# Report 3: Your holiday watchlist (TryHackMe promotional email)
+# Report 2: Your holiday watchlist (TryHackMe promotional email)
 
 **Date:** 30 Dec 2026
 
