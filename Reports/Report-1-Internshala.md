@@ -3,8 +3,8 @@
 **Date:** 29 Dec 2026
 
 **Observed (facts I saw):**
-- From: internshala.com
-- Return-Path: amazonses.com (different from From)
+- From: internshala[.]com
+- Return-Path: amazonses[.]com (different from From)
 - SPF: pass
 - DKIM: pass
 - DMARC: pass
